@@ -66,9 +66,9 @@ pip install -r requirements.txt
 ### ٣) التشغيل الفوري على Termux (أندرويد) بدون الحاجة لـ PyTorch
 يحتوي المشروع على محرك استدلال خفيف يعمل بـ **NumPy فقط** (`src/numpy_engine.py` + `models/noor_weights.npz`) ويعطي نفس ردود PyTorch حرفياً:
 
-**الطريقة الأولى (تحميل ملف ZIP مباشرة من GitHub Releases):**
+**الطريقة الأولى (تحميل ملف ZIP مباشرة وتشغيله في أمر واحد):**
 ```bash
-pkg install -y python python-numpy unzip curl && curl -L -o noor_arabic_ai_termux.zip https://github.com/asdasder456123123/noor-arabic-ai/releases/download/v1.0.0/noor_arabic_ai_termux.zip && unzip -o noor_arabic_ai_termux.zip -d ~ && cd ~/noor_arabic_ai && python chat.py
+pkg install -y python python-numpy unzip curl && curl -L -o noor_arabic_ai_termux.zip https://github.com/asdasder456123123/noor-arabic-ai/raw/main/releases/noor_arabic_ai_termux.zip && unzip -o noor_arabic_ai_termux.zip -d ~ && cd ~/noor_arabic_ai && python chat.py
 ```
 
 **الطريقة الثانية (عبر `git clone`):**
@@ -76,7 +76,9 @@ pkg install -y python python-numpy unzip curl && curl -L -o noor_arabic_ai_termu
 pkg install -y git python python-numpy && git clone https://github.com/asdasder456123123/noor-arabic-ai.git && cd noor-arabic-ai && python chat.py
 ```
 
-*(لتحميل ملفات الأرشيف يدوياً: راجع صفحة [الإصدار v1.0.0](https://github.com/asdasder456123123/noor-arabic-ai/releases/tag/v1.0.0).)*
+**روابط التحميل المباشرة لملفات الأرشيف (ZIP):**
+- [noor_arabic_ai_termux.zip](https://github.com/asdasder456123123/noor-arabic-ai/raw/main/releases/noor_arabic_ai_termux.zip) — النسخة الخفيفة لتيرماكس / أندرويد (3.55 ميجابايت، تعمل بـ NumPy فقط).
+- [noor_arabic_ai.zip](https://github.com/asdasder456123123/noor-arabic-ai/raw/main/releases/noor_arabic_ai.zip) — النسخة الكاملة بأوزان PyTorch (7.05 ميجابايت، للحاسوب أو إعادة التدريب).
 
 ---
 
