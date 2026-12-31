@@ -76,6 +76,12 @@ pkg install -y python python-numpy unzip curl && curl -L -o noor_arabic_ai_termu
 pkg install -y git python python-numpy && git clone https://github.com/asdasder456123123/noor-arabic-ai.git && cd noor-arabic-ai && python chat.py
 ```
 
+**تشغيل واجهة الويب على Termux بدون أي `pip install`:**
+```bash
+cd ~/noor_arabic_ai && python server.py
+```
+ثم افتح المتصفح على `http://localhost:8000` (يعمل بخادم بايثون المدمج مباشرة بدون الحاجة لـ FastAPI أو Pydantic أو Rust).
+
 **روابط التحميل المباشرة لملفات الأرشيف (ZIP):**
 - [noor_arabic_ai_termux.zip](https://github.com/asdasder456123123/noor-arabic-ai/raw/main/releases/noor_arabic_ai_termux.zip) — النسخة الخفيفة لتيرماكس / أندرويد (3.55 ميجابايت، تعمل بـ NumPy فقط).
 - [noor_arabic_ai.zip](https://github.com/asdasder456123123/noor-arabic-ai/raw/main/releases/noor_arabic_ai.zip) — النسخة الكاملة بأوزان PyTorch (7.05 ميجابايت، للحاسوب أو إعادة التدريب).
